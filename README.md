@@ -69,7 +69,7 @@ PAD_NAME="MIYOO Player1" GAME_MATCH="ua_host" python3 exitwatch.py
 |---|---|
 | 游戏本体 | 从官方商店/官方发布页购买或下载；不要使用来路不明的整合包 |
 | 游戏 APK / 数据 | 仅在你自己的设备上做兼容性移植 |
-| `ua_host64` | Unity Android 游戏的 ARM64 Linux host，属于 PortMaster 生态，**不在本仓库**；请从 PortMaster 上游获取并遵守其许可证 |
+| `ua_host64` | Unity Android 游戏的 ARM64 Linux host，来自 [wild1walker/portmaster-unity](https://github.com/wild1walker/portmaster-unity)（MIT），**不在本仓库**；构建见 [docs/UA-HOST.md](docs/UA-HOST.md) |
 | aarch64 工具链 | Miyoo Flip SDK / Buildroot / 发行版交叉工具链 |
 | 图标与截图 | 请使用你自己制作或已获授权的图片 |
 

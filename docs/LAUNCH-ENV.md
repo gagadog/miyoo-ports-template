@@ -15,7 +15,7 @@
 
 ## ua_host（Unity Android 移植）
 
-这些是 PortMaster `ua_host` 的约定，不是本模板实现的：
+这些是 portmaster-unity `ua_host` 的约定，不是本模板实现的：
 
 | 变量 | 示例 | 说明 |
 |---|---|---|
