@@ -1,5 +1,7 @@
 # Miyoo Ports Template · 通用 Ports 启动模板
 
+[中文](README.md) | [English](README.en.md)
+
 给 **Miyoo Flip（RK3566 原厂系统）** 以及 Knulli / ROCKNIX / muOS / ArkOS / AmberELEC
 等 Linux 掌机用的最小 Ports 外壳：启动脚本、强制退出、App/Ports 元数据模板。
 

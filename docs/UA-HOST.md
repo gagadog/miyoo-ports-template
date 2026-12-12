@@ -1,4 +1,6 @@
-# ua_host64 来源
+﻿# ua_host64 来源
+
+[中文](UA-HOST.md) | [English](UA-HOST.en.md)
 
 `ua_host64` 不在本模板里，也不由本仓库分发。
 
@@ -21,3 +23,4 @@ runtime/build.sh          # 产物 runtime/host/out/arm64/ua_host
 <https://github.com/gagadog/miyoo-flip-ports/blob/main/docs/UA-HOST.md>
 
 不要从网盘、整合包或“修改器版”里取 `ua_host64`。
+
