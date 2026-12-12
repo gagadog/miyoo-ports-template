@@ -1,0 +1,9 @@
+{
+  "package": "com.example.yourgame.port",
+  "label": "YourGame",
+  "label.ch.lang": "你的游戏",
+  "icon": "icon.png",
+  "iconsel": "icon.png",
+  "launch": "launch.sh",
+  "description": "YourGame (engine/version) personal port"
+}

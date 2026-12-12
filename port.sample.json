@@ -1,0 +1,31 @@
+{
+  "version": 4,
+  "name": "YourGame.zip",
+  "items": [
+    "YourGame.sh",
+    "yourgame"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Your Game",
+    "porter": [
+      "personal"
+    ],
+    "desc": "Your Game on a Linux handheld through a personal port.",
+    "desc_md": null,
+    "inst": "Uses your own legally purchased game files; no game data is distributed.",
+    "inst_md": null,
+    "genres": [],
+    "image": null,
+    "rtr": false,
+    "exp": true,
+    "runtime": [],
+    "store": [],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": ""
+  }
+}
